@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		atzeJlYRj9V5pfo+diE0Bhyh1U4=
+		6PtYbEixJ1UtXXcUCE3aSp7GZK0=
 		</data>
 		<key>Headers/WalletSdk.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/WalletUISdk-Swift.h</key>
 		<data>
-		DUHO08Rc/pdik5cWaJ0dKZxrv/A=
+		8ynt/e4qYayGu9R2AQpTOiR86qo=
 		</data>
 		<key>Headers/WalletUiSdk.h</key>
 		<data>
@@ -22,35 +22,35 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3KTb4s6ma02054MzZiqbTjbhA1k=
+		TN7Rcr1dKaL4HrqJc7dc1DNVRXY=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		G4+ot7n4fnijnujoT31sz/Mr/XM=
+		XupQzDdeb8U0/ACmljZiV5LRBc4=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		SFVmT0vo51YiJqPiTFtpX5Ug5v4=
+		srZn53Kx0WXP0LuXJvnqeFIxxH0=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1qo3l7m7lYQVwhy+2pGyOiokx7s=
+		PD2JUySVKNzLQAegn90b9w2KQNk=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		EGxDbFisn7eho+dA15Ht2KHddn4=
+		N7+Kf4szPBHoAtM7jLWWhpMXP7o=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1qo3l7m7lYQVwhy+2pGyOiokx7s=
+		PD2JUySVKNzLQAegn90b9w2KQNk=
 		</data>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WUDvm5AWzLClO5gaCJTLDaJrbvA=
+		dF0gg5lHUNitYAqvKl+pSJP/1+8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		mkq9v6qfnRaiTcHMaXBmOo+NzEk=
+		hoWkA1+1JJ5DV2en4G17iOdS2DU=
 		</data>
 		<key>OFL.txt</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>TensorFlowLite.bundle/Info.plist</key>
 		<data>
-		kY90jNq9avsSqa3eIWpOqu/xMSQ=
+		tVzBdr882tGbymFdkXKXob+FVYQ=
 		</data>
 		<key>TensorFlowLite.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -190,7 +190,7 @@
 		</data>
 		<key>TensorFlowLiteC.bundle/Info.plist</key>
 		<data>
-		40XAh/cjv/emw6GcWyaDvHyE//Q=
+		wH+C7RSXVRa8zR5xa7Mn3mcp5Io=
 		</data>
 		<key>TensorFlowLiteC.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -198,7 +198,7 @@
 		</data>
 		<key>TensorFlowLiteCMetal.bundle/Info.plist</key>
 		<data>
-		Te5/+CI8Z/rBRIx5B8F/PpxNWPI=
+		+DZV5Nm75cHEM2N1Qgwmwcg/nzA=
 		</data>
 		<key>TensorFlowLiteCMetal.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -252,7 +252,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			DqniSJsuws2cGpHtrbQ5XTHz3uI=
+			+/bburukD/8Z9A4hI3C/31p4+lM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -264,7 +264,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZQIJEW7wJlmLjgON/WobUc4jUBgvGL7+/0GbgOHP6kU=
+			WqewC8gdOWH02ZOLmaaPY7vUCCiGWny/PHftmIBi2kE=
 			</data>
 		</dict>
 		<key>Headers/WalletSdk.h</key>
@@ -278,7 +278,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			klGSi7B77RFF1ow3hzGB2MFowyzlijvkxa62j0uvhDg=
+			POsLYDyMYlLtmGTkWrHVxbua9Yr47ljsYanTkYEBRVs=
 			</data>
 		</dict>
 		<key>Headers/WalletUiSdk.h</key>
@@ -292,49 +292,49 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			04HK4AihO4bmqQqtRbt0FL7fPq+R9MurBTgznVQZRcQ=
+			6kxAw0jM3OW/Yawp5KcyZ2OSErEgZeFtuS13JlaK81Y=
 			</data>
 		</dict>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hByCAc0qOCe69v4RGsQSAYpH6Z/icX6k6ZqSCEQhN6U=
+			YjNKgFaLdDFSSpQee4bxoWqN1zkyVMdfzH+frohYOmM=
 			</data>
 		</dict>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RgL7h61lDK+9e6jpeTzYPf/dV2R1V5fM+YNj1BDQsZk=
+			x3bP361PlKCPg8ZlZD1hRKBRF7Eiu01Zlt7DIvXw3Yo=
 			</data>
 		</dict>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6em5FSr82Wu7vV3UrjgdYhLPt2W+Hc2VuFjM1AVaUxM=
+			Zt4i5iAPaIhOKhpOjm7m/gjkOT2h9gvRJ1aMjtqLgRk=
 			</data>
 		</dict>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RgL7h61lDK+9e6jpeTzYPf/dV2R1V5fM+YNj1BDQsZk=
+			x3bP361PlKCPg8ZlZD1hRKBRF7Eiu01Zlt7DIvXw3Yo=
 			</data>
 		</dict>
 		<key>Modules/WalletUISdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O1WkbqeXVqrb3fILlwSsm3lm9g3XKr05G8CScwowdA4=
+			4PUYshhEQNi0MXVygWPMCacOEALrAc+GfIop/YQwN3w=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x1HgfF5D3vNXbZySXw2KbZpjhugJC6Ru8qrfPVy90OM=
+			bwCeXg4zOPF/9yFP0BFfWMvZhXrx0ngFjMU17vrXDUE=
 			</data>
 		</dict>
 		<key>OFL.txt</key>
@@ -565,7 +565,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			G6PMX41r4/bBlTLs65DQccngTswZiN6jw4MGHBRlqbQ=
+			gvHlDVLcLQcey3k5T/ajzAic9X77EN62z0tLDzMx/0o=
 			</data>
 		</dict>
 		<key>TensorFlowLite.bundle/PrivacyInfo.xcprivacy</key>
@@ -579,7 +579,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yoJ+vMiLqWjpFRHzSL62KkrXnBJ354kqR4fBlPd0ggg=
+			3OxgZAM2Px5x/UrTplSB1vveeyTEb2Rk3U58yDBoASs=
 			</data>
 		</dict>
 		<key>TensorFlowLiteC.bundle/PrivacyInfo.xcprivacy</key>
@@ -593,7 +593,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QRhbLnNhXzcfAtEvZgrzUf5J8uY7nGQWrg4WmE1ejxI=
+			+9vWxJDOcTpZwRBcbS7fucnXo0UlMXW0TF2Adkce7MI=
 			</data>
 		</dict>
 		<key>TensorFlowLiteCMetal.bundle/PrivacyInfo.xcprivacy</key>
@@ -684,7 +684,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tIkKzy+l84zrqkdn80rEx8LiOYR23Ej/kFgQohkA3j4=
+			7k6MIim8oR4IurTcBvTlOJ0ZkImGkg6bXAmjUSEeGHI=
 			</data>
 			<key>optional</key>
 			<true/>

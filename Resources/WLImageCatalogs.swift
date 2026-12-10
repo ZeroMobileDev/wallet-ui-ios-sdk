@@ -242,6 +242,7 @@ final class WLImageCatalog: ImageCatalog {
     lazy var kycIdentityVerify = WLImage(imageAssetName: "kyc-identity-verify")
     lazy var kycImage = WLImage(imageAssetName: "kyc-image")
     lazy var opetLogo = WLImage(imageAssetName: "opet-logo")
+    lazy var icBNPL = WLImage(imageAssetName: "ic-bnpl-blue")
 
     init() {}
 }
@@ -481,4 +482,5 @@ protocol ImageCatalog {
     var kycIdentityVerify: WLImage { get }
     var kycImage: WLImage { get }
     var opetLogo: WLImage { get }
+    var icBNPL: WLImage { get }
 }

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		KE4wycicvW41zT2NEkFnZM0/bdQ=
+		vreufq1LQ/bCHD4f6se0dHYbL0k=
 		</data>
 		<key>BaseCardView.nib</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>CardView.nib</key>
 		<data>
-		mTbs1stTPsmJkd2GnipnNpAEYO8=
+		DbGFJvxTo4vLe0TBzTNmPL9lzYI=
 		</data>
 		<key>Headers/wallet_ios_sdk.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		sxWN3xOyh2gsGwvNGT6SyuLx6bc=
+		AM+MTNhNntyTMEzcJL/wub6jR5k=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -30,23 +30,23 @@
 		</data>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		R/YiDPLmVaP0fE6HhtONmsM/HU4=
+		3S4tp2xcTxqHBRDUnKezfAP5ZGo=
 		</data>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		hbHnJ2E5tJ//Lv0Scpx0jGuWh0s=
+		tRLj007mmZa6AvS6UaFGMwYfbIY=
 		</data>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		VN9RdUtrcwgNdxgDrr9az92yvTU=
+		m/UmCdqdL+lKFRgpTjGQEJ1o3qo=
 		</data>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		hbHnJ2E5tJ//Lv0Scpx0jGuWh0s=
+		tRLj007mmZa6AvS6UaFGMwYfbIY=
 		</data>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		/iuA1gibucVIEM25yTnqyiO/bks=
+		ACok9dYL8DXj1jI+mkryp0SIHBI=
 		</data>
 		<key>star.dgpara.com.der</key>
 		<data>
@@ -64,6 +64,10 @@
 		<data>
 		JIB4aYU4rgO+XcGJ1U+pF1KfjPo=
 		</data>
+		<key>walletorchestrator.dgpaysit.com.der</key>
+		<data>
+		cbmIlMrvp3MNW1F9QNqvG+Ptkts=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -71,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EAgyehEY3YKYpIsX9tOfjcb5LXCpjVInVPSbD4/brsU=
+			R7/XclVo65EsxWEBmTUIdsM5ZYAlDNRiXbr5yz+RrDA=
 			</data>
 		</dict>
 		<key>BaseCardView.nib</key>
@@ -85,7 +89,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jTlZs47p37Pg3wgQUImxDl5e4cc50nb6+rYVdgvCeto=
+			gK20ZO++L2vDPpqxNOgM8TtUF4gdC8+k2kLmZat7/7M=
 			</data>
 		</dict>
 		<key>Headers/wallet_ios_sdk.h</key>
@@ -106,35 +110,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h7It4hj+d5237IkfYSA+PA4tgUU+08O5tUbEL1sR0Uk=
+			asPr/FopjOswt5bvxvG+zi0TtwZcL75YttGdZrFVvPM=
 			</data>
 		</dict>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LKGbE6M/NtdwxP6X/P56B7+qFdj8cqsU9D3N2c5apcY=
+			1Lx1j8v8uTyUdlxxjKJi9b/tcZEx/odaF8Ez11uLT38=
 			</data>
 		</dict>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6FdbHkIs87w4yu9KYTY0O8P3pq3h9K5mcOf3QKPiCig=
+			RZkQAaau5V4wkah833v90XxctSzS7Nslr0BgBvAga5Y=
 			</data>
 		</dict>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LKGbE6M/NtdwxP6X/P56B7+qFdj8cqsU9D3N2c5apcY=
+			1Lx1j8v8uTyUdlxxjKJi9b/tcZEx/odaF8Ez11uLT38=
 			</data>
 		</dict>
 		<key>Modules/wallet_ios_sdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8d0zo3inpUHAaAZdfnqKIlo/lk3LPMX4y16YE4b93Ck=
+			yfN5MGC1YCD0u9Q2BoRFVdZGVrW8Y5RXtlrxcmcrMiU=
 			</data>
 		</dict>
 		<key>star.dgpara.com.der</key>
@@ -163,6 +167,13 @@
 			<key>hash2</key>
 			<data>
 			/Wj8ShfuDaqgLN9z2SaDYIdxA3WABiA5z66iMz7Qmp0=
+			</data>
+		</dict>
+		<key>walletorchestrator.dgpaysit.com.der</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4X+CXoCXudoXTJkO/jNT0GGDQxSSk7DcGIuwcSPF4JY=
 			</data>
 		</dict>
 	</dict>

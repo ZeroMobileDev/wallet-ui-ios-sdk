@@ -669,7 +669,7 @@
 "ProfileInformationsScreen.Text.RemoveAccount" = "Hesabımı Kapat";
 "ProfileInformationsScreen.Text.Warning" = "Uyarı";
 "ProfileInformationsScreen.Text.WarningText" = "Opet Pay hesabınızı kapatmanız durumunda Opet Pay hesabınıza ilişkin tüm bilgileriniz iptal edilecektir. Opet Kart üyeliğiniz devam edecektir. Opet Pay hesabınızı aktif hale getirmek için yeniden üyelik oluşturmanız gerekecektir. Onaylıyor musunuz?";
-"ProfileInformationsScreen.Text.Description" = "Uzaktan Kimlik Tespit Süreci sonlandıracak ve daha sonra kaldığın yerden devam edemeyeceksin Akışı sonlandırmak istediğine emin misin?";
+"ProfileInformationsScreen.Text.Description" = "Uzaktan Kimlik Tespit Süreci sonlandıracak ve daha sonra kaldığın yerden devam edemeyeceksin. Akışı sonlandırmak istediğine emin misin?";
 "ProfileInformationsScreen.Text.Btn.Accept" = "Sonlandır";
 "ProfileInformationsScreen.Text.Btn.Deny" = "Vazgeç";
 
